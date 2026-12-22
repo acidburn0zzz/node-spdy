@@ -6,6 +6,6 @@
     "start": "node --harmony app.js"
   },
   "dependencies": {
-    "koa": "^0.6.1"
+    "koa": "^3.3.1"
   }
 }
